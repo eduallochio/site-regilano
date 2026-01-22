@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Regilano Dornellas - Design de Interiores. Criando ambientes que inspiram e perduram.">
+    <meta name="keywords" content="design de interiores, decoração, arquitetura, projetos residenciais, projetos comerciais">
+    <meta property="og:title" content="Regilano Dornellas | Design de Interiores">
+    <meta property="og:description" content="Criando ambientes que inspiram e perduram">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🏛️</text></svg>">
+    <title>Regilano Dornellas | Design de Interiores</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Minimal Navigation -->
+    <nav class="minimal-nav">
+        <button class="menu-icon" aria-label="Menu">
+            <span></span>
+            <span></span>
+        </button>
+        <a href="#projetos" class="work-link">Projetos</a>
+    </nav>
+
+    <!-- Full Screen Menu -->
+    <div class="fullscreen-menu">
+        <button class="menu-close" aria-label="Fechar menu">
+            <span></span>
+            <span></span>
+        </button>
+        <div class="menu-content">
+            <div class="menu-brand">
+                <h2>REGILANO<br>DORNELLAS</h2>
+                <p>Design de Interiores</p>
+            </div>
+            <ul class="menu-links">
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#processo">Processo</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#orcamento">Orçamento</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-footer">
+                <a href="https://www.instagram.com/regilano.design/" target="_blank">Instagram</a>
+                <a href="mailto:contato@regilanodornellas.com">Email</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section with Slideshow -->
+    <section class="hero-slideshow">
+        <div class="slideshow-container">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1920&h=1080&fit=crop&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&h=1080&fit=crop&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1920&h=1080&fit=crop&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&h=1080&fit=crop&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1920&h=1080&fit=crop&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1920&h=1080&fit=crop&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=1920&h=1080&fit=crop&q=80')"></div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1920&h=1080&fit=crop&q=80')"></div>
+        </div>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content-corner">
+            <h1 class="hero-title-corner">Criando ambientes<br>que inspiram<br>e perduram</h1>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro-section">
+        <div class="container">
+            <div class="intro-content">
+                <h2>Cada projeto é uma história única</h2>
+                <p>Equilibrando arte e funcionalidade, criamos espaços evocativos, elegantes e distintivos. 
+                   Nossa missão é criar ambientes que funcionam perfeitamente enquanto promovem conexões 
+                   significativas com as pessoas que os vivenciam.</p>
+                <a href="#sobre" class="link-arrow">Conheça nosso trabalho</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section id="projetos" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Projetos Selecionados</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="residencial">Residencial</button>
+                    <button class="filter-btn" data-filter="comercial">Comercial</button>
+                    <button class="filter-btn" data-filter="corporativo">Corporativo</button>
+                </div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-category="residencial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&h=800&fit=crop" alt="Residência Contemporânea" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Residencial</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Residência Contemporânea</h3>
+                        <p>Design minimalista com toques de sofisticação</p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-category="comercial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop" alt="Loft Urbano" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Comercial</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Loft Urbano</h3>
+                        <p>Integração perfeita entre trabalho e lifestyle</p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-category="residencial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop" alt="Apartamento Elegante" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Residencial</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Apartamento Elegante</h3>
+                        <p>Modernidade e conforto em cada detalhe</p>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" data-category="corporativo">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=800&fit=crop" alt="Escritório Corporativo" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Corporativo</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Escritório Corporativo</h3>
+                        <p>Ambientes que potencializam produtividade</p>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card" data-category="residencial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop" alt="Casa de Campo" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Residencial</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Casa de Campo</h3>
+                        <p>Harmonia entre natureza e design</p>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card" data-category="comercial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&h=800&fit=crop" alt="Restaurante Boutique" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="project-category">Comercial</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Restaurante Boutique</h3>
+                        <p>Experiências gastronômicas memoráveis</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="processo" class="process-section">
+        <div class="container">
+            <h2>Nosso Processo</h2>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Descoberta</h3>
+                    <p>Entendemos sua visão, necessidades e aspirações para criar uma base sólida para o projeto.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Conceito</h3>
+                    <p>Desenvolvemos ideias inovadoras que traduzem sua personalidade em elementos de design.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Desenvolvimento</h3>
+                    <p>Refinamos cada detalhe, materiais e acabamentos para garantir excelência.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <h3>Execução</h3>
+                    <p>Coordenamos a implementação com precisão, garantindo que a visão se torne realidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Curiosos, refinados,<br>mestres do nosso ofício.</h2>
+                    <p>Valorizamos exploração, criatividade e colaboração, abraçando vozes diversas e 
+                       visão compartilhada para moldar design e cultura com integridade.</p>
+                    <p>Com anos de experiência em design de interiores, Regilano Dornellas traz uma 
+                       perspectiva única que combina sensibilidade estética com soluções práticas, 
+                       criando ambientes que verdadeiramente refletem a essência de cada cliente.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/regilano-photo.jpg" alt="Regilano Dornellas" loading="lazy">
+                    <div class="about-info">
+                        <h3>Regilano Dornellas</h3>
+                        <p>Designer de Interiores</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2>O que nossos clientes dizem</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <blockquote>
+                        "Regilano transformou completamente nossa visão em realidade. O resultado superou 
+                        todas as expectativas, criando um espaço que é ao mesmo tempo elegante e acolhedor."
+                    </blockquote>
+                    <cite>— Maria Silva, Cliente Residencial</cite>
+                </div>
+                <div class="testimonial">
+                    <blockquote>
+                        "Profissionalismo impecável e atenção aos detalhes extraordinária. Cada elemento 
+                        foi cuidadosamente pensado para criar um ambiente único para nosso negócio."
+                    </blockquote>
+                    <cite>— João Santos, Cliente Comercial</cite>
+                </div>
+                <div class="testimonial">
+                    <blockquote>
+                        "A capacidade de ouvir e traduzir nossos desejos em um projeto coerente e belo 
+                        é o que torna o trabalho do Regilano excepcional."
+                    </blockquote>
+                    <cite>— Ana Costa, Cliente Residencial</cite>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-prev" aria-label="Anterior">←</button>
+                <button class="testimonial-next" aria-label="Próximo">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Budget Form Section -->
+    <section id="orcamento" class="budget-section">
+        <div class="container">
+            <div class="budget-header">
+                <h2>Solicite um Orçamento</h2>
+                <p>Preencha o formulário abaixo e entraremos em contato em breve</p>
+            </div>
+            
+            <div class="budget-form-container">
+                <form class="custom-budget-form" id="budgetForm">
+                    <!-- Nome -->
+                    <div class="form-field">
+                        <label for="nome">Qual o seu nome? *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-field">
+                        <label for="email">Qual o seu e-mail? *</label>
+                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                    </div>
+
+                    <!-- Telefone -->
+                    <div class="form-field">
+                        <label for="telefone">Qual o seu telefone? *</label>
+                        <input type="tel" id="telefone" name="telefone" required placeholder="(00) 00000-0000">
+                    </div>
+
+                    <!-- Tipo de Projeto -->
+                    <div class="form-field">
+                        <label for="tipoProjeto">Qual tipo de projeto você precisa? *</label>
+                        <select id="tipoProjeto" name="tipoProjeto" required>
+                            <option value="">Escolher</option>
+                            <option value="residencial">Projeto residencial completo</option>
+                            <option value="comercial">Projeto comercial</option>
+                            <option value="reforma">Reforma/Renovação</option>
+                            <option value="consultoria">Consultoria de design</option>
+                            <option value="decoracao">Decoração de ambientes</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <!-- Ambiente -->
+                    <div class="form-field">
+                        <label for="ambiente">Qual ambiente você deseja projetar?</label>
+                        <input type="text" id="ambiente" name="ambiente" placeholder="Ex: Sala de estar, quarto, escritório, etc.">
+                    </div>
+
+                    <!-- Metragem -->
+                    <div class="form-field">
+                        <label for="metragem">Qual a metragem aproximada do espaço? (m²)</label>
+                        <input type="text" id="metragem" name="metragem" placeholder="Ex: 50m², 100m², não sei ainda">
+                    </div>
+
+                    <!-- Orçamento -->
+                    <div class="form-field">
+                        <label for="orcamento">Qual o orçamento disponível para o projeto?</label>
+                        <select id="orcamento" name="orcamento">
+                            <option value="">Escolher</option>
+                            <option value="ate-30k">Até R$ 30.000</option>
+                            <option value="30k-60k">R$ 30.000 - R$ 60.000</option>
+                            <option value="60k-100k">R$ 60.000 - R$ 100.000</option>
+                            <option value="100k-200k">R$ 100.000 - R$ 200.000</option>
+                            <option value="acima-200k">Acima de R$ 200.000</option>
+                            <option value="nao-definido">Ainda não tenho um orçamento definido</option>
+                        </select>
+                    </div>
+
+                    <!-- Prazo -->
+                    <div class="form-field">
+                        <label for="prazo">Qual o prazo que você tem em mente?</label>
+                        <select id="prazo" name="prazo">
+                            <option value="">Escolher</option>
+                            <option value="imediato">Preciso começar imediatamente</option>
+                            <option value="1-3meses">Dentro de 1 a 3 meses</option>
+                            <option value="3-6meses">Dentro de 3 a 6 meses</option>
+                            <option value="6meses">Mais de 6 meses</option>
+                            <option value="flexivel">Ainda não defini</option>
+                        </select>
+                    </div>
+
+                    <!-- Descrição -->
+                    <div class="form-field">
+                        <label for="descricao">Conte-nos mais sobre seu projeto e suas expectativas *</label>
+                        <textarea id="descricao" name="descricao" rows="5" required placeholder="Descreva o que você imagina para seu espaço, estilo preferido, necessidades específicas, etc."></textarea>
+                    </div>
+
+                    <!-- Como Conheceu -->
+                    <div class="form-field">
+                        <label for="comoConheceu">Como você conheceu nosso trabalho?</label>
+                        <select id="comoConheceu" name="comoConheceu">
+                            <option value="">Escolher</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="google">Pesquisa no Google</option>
+                            <option value="indicacao">Indicação de amigos/conhecidos</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="pinterest">Pinterest</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <!-- Botões -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn-submit">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                            </svg>
+                            Enviar Solicitação
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="budget-cta">
+                <p>Preferência por contato direto?</p>
+                <a href="https://wa.me/5511999999999" class="btn-whatsapp" target="_blank">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                    Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <div class="contact-content-simple">
+                <h2>Vamos criar algo<br>extraordinário juntos.</h2>
+                <p>Entre em contato para discutir seu próximo projeto.</p>
+                
+                <div class="contact-methods">
+                    <a href="https://wa.me/5527998339104" class="contact-card whatsapp-card" target="_blank">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h3>WhatsApp</h3>
+                            <p>+55 (27) 99833-9104</p>
+                        </div>
+                    </a>
+                    
+                    <a href="mailto:contato@regilanodesign.com" class="contact-card email-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>contato@regilanodesign.com</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/regilano.design/" class="contact-card instagram-card" target="_blank">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Instagram</h3>
+                            <p>@regilano.design</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20mais%20sobre%20os%20projetos%20de%20design%20de%20interiores" class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>REGILANO DORNELLAS</h3>
+                    <p>Design de Interiores</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="#projetos">Projetos</a></li>
+                            <li><a href="#processo">Processo</a></li>
+                            <li><a href="#sobre">Sobre</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li><a href="mailto:contato@regilanodornellas.com">Email</a></li>
+                            <li><a href="tel:+5511999999999">Telefone</a></li>
+                            <li><a href="https://www.instagram.com/regilano.design/" target="_blank">Instagram</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Regilano Dornellas Design de Interiores. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
